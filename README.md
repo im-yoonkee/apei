@@ -1,2 +1,2 @@
 # apei
-graduation_design
+An educational multi-agent application built for practice.
